@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <meta name="Home description" content="Home">
+    <meta name="keywords" content="Home HTML CSS Tutorial">
+    <meta name="author" content="Quang Vinh">
+    <!--<meta http-equiv="refresh" content="2">-->
+</head>
+<body>
+    <!--buttons-->
+    <button onclick="changeText()" style="border-radius: 5px; background-color: aqua;">
+        Click me 
+    </button>
+    <h2 id="h2id">HELLO WORLD</h2>
+    <script>
+        changeText = () => {
+            document.getElementById("h2id").innerHTML="GOODBYE";
+        }
+    </script>
+</body>
+</html>

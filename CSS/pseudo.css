@@ -1,0 +1,11 @@
+button:hover{
+    background-color: red;
+}
+
+button:active{
+    background: green;
+}
+
+li:nth-child(3n+1) {
+    color: red;
+}

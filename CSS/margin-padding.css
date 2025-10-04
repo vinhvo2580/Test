@@ -1,0 +1,15 @@
+#box1{
+    width: 200px;
+    height: 200px;
+    border-style: solid;
+    background-color: yellow;
+}
+
+#box2{
+    width: 200px;
+    height: 200px;
+    border-style: solid;
+    background-color: blue;
+    margin-top: 10px;
+    padding-top: 10px;
+}

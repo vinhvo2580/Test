@@ -1,0 +1,15 @@
+h1{
+    color: yellow;
+}
+
+@media all and (max-width: 768px) {
+    h1{
+        color: red;
+    }
+}
+
+@media all and (max-width: 480px) {
+    h1{
+        color: blue;
+    }
+}
